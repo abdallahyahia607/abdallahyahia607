@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Abdallah 👋
 
-<!--
-**abdallahyahia607/abdallahyahia607** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I graduated from Asia Pacific University (APU), Malaysia, with a BSc (Hons) in Computer Science (Data Analytics), a dual degree programme with De Montfort University, UK. I'm looking for an entry-level **Data Analyst** role.
 
-Here are some ideas to get you started:
+## Skills
+Python · SQL · Power BI · Streamlit · pandas · scikit-learn · SSAS / MDX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **[Traffic Accident Analytics](https://github.com/abdallahyahia607/traffic-accident-analytics)**: road accidents in France, with a [live dashboard](https://traffic-accident-analytics.streamlit.app/)
+- **[Crop Yield Prediction](https://github.com/abdallahyahia607/crop-yield-prediction)**: predicting crop yield with machine learning
+- **[AdventureWorks Sales Dashboard](https://github.com/abdallahyahia607/adventureworks-powerbi-dashboard)**: sales analysis using SSAS, MDX and Power BI
+
+## Contact
+https://www.linkedin.com/in/abdallahyahia/ · abdallahyahia521@gmail.com
